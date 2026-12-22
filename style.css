@@ -60,6 +60,18 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text
 .tile:hover h3,.tile:focus-visible h3{text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:3px}
 .tile .more{margin-top:auto;padding-top:16px;font-weight:700}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.top{background:var(--ink);color:var(--bg);font-size:15px}
+.top .in{display:flex;gap:22px;flex-wrap:wrap;padding:8px max(5vw,16px)}
+.top a{text-decoration:none;font-weight:700}.top span{margin-left:auto;opacity:.8}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 32px}
+.feat{border-top:2px solid var(--line);padding-top:14px}.feat h3{font-size:20px}.feat p{margin:0}
+.others{display:flex;gap:12px;flex-wrap:wrap}
+.frm{display:grid;gap:6px;background:var(--bg);padding:24px;border:2px solid var(--line)}
+.frm label{font-weight:700;font-size:15px;margin-top:8px}
+.frm input,.frm textarea{font:inherit;font-size:16px;padding:12px;border:1px solid var(--mute);background:var(--bg);color:var(--ink);width:100%}
+.frm input:focus-visible,.frm textarea:focus-visible{outline:3px solid var(--y);outline-offset:1px}
+.frm button{margin-top:14px;cursor:pointer;justify-self:start;font:inherit;font-weight:700}
+@media(max-width:520px){.top span{display:none}}
 .art{max-width:760px}.art h2{margin:32px 0 12px;font-size:28px}.art ul{padding-left:18px}.art li{margin-bottom:8px}
 .steps{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))!important}
 .two ul{padding-left:18px}.two li{margin-bottom:8px}
