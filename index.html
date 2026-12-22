@@ -4,89 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ElZa – elektro a zabezpečení</title>
-<meta name="claude:search" content="Návrh webu živnostníka z oboru elektro: revize elektroinstalací a hromosvodů, elektroinstalace a zabezpečovací systémy EZS. Jednostránkový web s ilustrací rozvaděče a revizního přístroje, sekcemi služeb, postupem spolupráce a kontaktem. Bílý podklad, černé písmo, betonově šedé plochy a bezpečnostní žlutá.">
-<meta name="description" content="Revize elektroinstalací a hromosvodů, elektroinstalace a zabezpečovací systémy (EZS) v Praze a Středočeském kraji. Revizní technik E2A.">
+<meta name="description" content="Revize elektroinstalací a hromosvodů, elektroinstalace a zabezpečovací systémy (EZS) v Praze a Středočeském kraji.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#f1f1ee);--mute:light-dark(#55554f,#b4b4ad);--con:light-dark(#d8d8d4,#2b2b29);--line:light-dark(#111,#f1f1ee);--y:#ffe600}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}
-img,svg{max-width:100%}
-.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
-.in{max-width:1240px;margin-inline:auto}
-h1,h2,h3{font-weight:500;line-height:1.05;margin:0}
-h1{font-size:clamp(34px,5vw,52px)}
-h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:24px}
-h3{font-size:22px;margin-bottom:10px}
-p{margin:0 0 14px;max-width:66ch}
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--con)}
-header .in{display:flex;align-items:center;gap:20px;padding:14px max(5vw,16px);flex-wrap:wrap}
-.logo{font-weight:700;font-size:22px;text-decoration:none;margin-right:auto}
-.logo span{font-weight:400;color:var(--mute);font-size:15px;margin-left:8px}
-nav{display:flex;gap:18px;flex-wrap:wrap;font-size:16px}
-nav a{text-decoration:none;padding:10px 0}
-nav a:hover,nav a:focus-visible{text-decoration:underline}
-.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center}
-.lead{font-size:19px;color:var(--mute);margin-top:18px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid var(--line);text-decoration:none;font-weight:700}
-.btn.pri{background:var(--ink);color:var(--bg)}
-.btn:focus-visible{outline:3px solid var(--y);outline-offset:2px}
-.where{margin-top:22px;font-size:15px;color:var(--mute)}
-.svc{background:var(--con)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
-.card{background:var(--bg);padding:28px 24px}
-.card .for{font-size:15px;color:var(--mute);margin-bottom:12px}
-.card ul{padding-left:18px;margin:0}
-.card li{margin-bottom:6px}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:s}
-.step{border-top:2px solid var(--line);padding-top:16px}
-.step b{display:block;font-size:19px;margin-bottom:6px}
-.svj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
-.why li{margin-bottom:10px}
-.me{background:var(--con)}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
-.facts div{border-top:2px solid var(--line);padding-top:12px}
-.facts strong{display:block;font-size:30px;font-weight:500;line-height:1.1}
-table{width:100%;border-collapse:collapse;margin:8px 0 18px;font-size:17px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--con)}th{font-weight:700;border-bottom:2px solid var(--line)}td:not(:first-child),th:not(:first-child){white-space:nowrap}.scroll{overflow-x:auto}
-.contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
-.big{font-size:clamp(24px,3vw,34px);font-weight:500;line-height:1.2;display:block;text-decoration:none;margin-bottom:8px}
-.note{font-size:14px;color:var(--mute)}
-footer{border-top:1px solid var(--con);font-size:15px;color:var(--mute)}
-footer .in{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
-@media(max-width:860px){.hero .in,.svj,.contact .in{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--con)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;color:var(--mute)}.stack td:first-child{padding-inline-start:0;font-weight:700}.stack td:first-child::before{content:none}}
-@media(max-width:520px){.steps,.facts{grid-template-columns:minmax(0,1fr)}nav{gap:14px}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="in">
-  <a class="logo" href="#">ElZa<span>elektro a zabezpečení</span></a>
-  <nav>
-    <a href="#revize">Revize</a>
-    <a href="#elektro">Elektroinstalace</a>
-    <a href="#ezs">Zabezpečení</a>
-    <a href="#cenik">Ceník</a>
-    <a href="#kontakt">Kontakt</a>
-  </nav>
+  <a class="logo" href="index.html">ElZa<span>elektro a zabezpečení</span></a>
+  <nav><a href="index.html" aria-current="page">Úvod</a><a href="revize.html">Revize</a><a href="elektroinstalace.html">Elektroinstalace</a><a href="zabezpeceni.html">Zabezpečení</a><a href="o-mne.html">O mně</a><a href="kontakt.html">Kontakt</a></nav>
 </div></header>
-
 <section class="band hero"><div class="in">
   <div>
     <h1>Revize, elektroinstalace a zabezpečení od jednoho technika</h1>
     <p class="lead">Revize elektroinstalací a hromosvodů pro firmy, SVJ, pronajímatele i domácnosti. Závady umím rovnou opravit a na stejné stavbě zapojit i zabezpečovací systém.</p>
     <div class="cta">
-      <a class="btn pri" href="#kontakt">Objednat revizi</a>
-      <a class="btn" href="#revize">Co revize obsahuje</a>
+      <a class="btn pri" href="kontakt.html">Objednat revizi</a>
+      <a class="btn" href="revize.html">Revize a ceník</a>
     </div>
-    <p class="where">Praha a Středočeský kraj · revizní technik E2A s osvědčením TIČR · koncese na zabezpečovací systémy od roku 2004</p>
+    <p class="where">Praha a Středočeský kraj · revizní technik E2A s osvědčením TIČR · koncese na zabezpečovací systémy od roku 2004 · Revize přijímám s termínem od ledna 2027.</p>
   </div>
-  <svg viewBox="0 0 560 440" role="img" aria-label="Otevřený elektrický rozvaděč s jističi a proudovým chráničem, před ním žlutý revizní měřicí přístroj">
+    <svg viewBox="0 0 560 440" role="img" aria-label="Otevřený elektrický rozvaděč s jističi a proudovým chráničem, před ním žlutý revizní měřicí přístroj">
     <defs>
       <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#e9e9e5"/><stop offset="1" stop-color="#c9c9c4"/></linearGradient>
       <linearGradient id="g2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff200"/><stop offset="1" stop-color="#f2c800"/></linearGradient>
@@ -101,7 +40,7 @@ footer .in{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
     <path d="M378 60 L432 78 L432 384 L378 374 Z" fill="#cfcfca"/>
     <rect x="420" y="210" width="8" height="34" rx="3" fill="#111"/>
     <!-- lišty a moduly -->
-    <g id="rows"></g>
+    <g><rect x="96" y="108" width="248" height="10" fill="#9a9a95"/><rect x="104" y="86" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="110" y="102" width="10" height="22" rx="2" fill="#111"/><rect x="128" y="86" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="134" y="102" width="10" height="22" rx="2" fill="#111"/><rect x="152" y="86" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="158" y="102" width="10" height="22" rx="2" fill="#111"/><rect x="176" y="86" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="182" y="102" width="10" height="22" rx="2" fill="#111"/><rect x="200" y="86" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="206" y="102" width="10" height="22" rx="2" fill="#111"/><rect x="224" y="86" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="230" y="102" width="10" height="22" rx="2" fill="#111"/><rect x="248" y="86" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="254" y="102" width="10" height="22" rx="2" fill="#111"/><rect x="272" y="86" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="278" y="102" width="10" height="22" rx="2" fill="#111"/><rect x="296" y="86" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="302" y="102" width="10" height="22" rx="2" fill="#111"/><rect x="96" y="204" width="248" height="10" fill="#9a9a95"/><rect x="104" y="182" width="94" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="146" y="198" width="10" height="22" rx="2" fill="#2a6fdb"/><circle cx="184" cy="196" r="6" fill="#ffe600" stroke="#111" stroke-width="1.5"/><rect x="200" y="182" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="206" y="198" width="10" height="22" rx="2" fill="#111"/><rect x="224" y="182" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="230" y="198" width="10" height="22" rx="2" fill="#111"/><rect x="248" y="182" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="254" y="198" width="10" height="22" rx="2" fill="#111"/><rect x="272" y="182" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="278" y="198" width="10" height="22" rx="2" fill="#111"/><rect x="296" y="182" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="302" y="198" width="10" height="22" rx="2" fill="#111"/><rect x="96" y="300" width="248" height="10" fill="#9a9a95"/><rect x="104" y="278" width="46" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="122" y="294" width="10" height="22" rx="2" fill="#111"/><rect x="152" y="278" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="158" y="294" width="10" height="22" rx="2" fill="#111"/><rect x="176" y="278" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="182" y="294" width="10" height="22" rx="2" fill="#111"/><rect x="200" y="278" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="206" y="294" width="10" height="22" rx="2" fill="#111"/><rect x="224" y="278" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="230" y="294" width="10" height="22" rx="2" fill="#111"/><rect x="248" y="278" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="254" y="294" width="10" height="22" rx="2" fill="#111"/><rect x="272" y="278" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="278" y="294" width="10" height="22" rx="2" fill="#111"/><rect x="296" y="278" width="22" height="56" rx="3" fill="#fff" stroke="#111" stroke-width="2"/><rect x="302" y="294" width="10" height="22" rx="2" fill="#111"/></g>
     <!-- vodiče dole -->
     <path d="M120 374 C120 400 130 410 150 420 M160 374 C160 398 168 410 182 420 M200 374 C200 396 206 410 216 420" fill="none" stroke="#111" stroke-width="4"/>
     <path d="M240 374 C240 396 246 410 256 420" fill="none" stroke="#2a6fdb" stroke-width="4"/>
@@ -126,137 +65,31 @@ footer .in{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
       <text x="400" y="236">revizní přístroj</text>
     </g>
   </svg>
-</div></section>
 
+</div></section>
 <section class="band svc"><div class="in">
-  <h2>Tři služby, jeden technik</h2>
-  <div class="grid">
-    <article class="card" id="revize">
-      <h3>Revize elektro a hromosvodů</h3>
-      <p class="for">Pro firmy, SVJ a bytová družstva, pronajímatele, realitní kanceláře a domácnosti</p>
-      <ul>
-        <li>Výchozí revize po montáži nebo rekonstrukci</li>
-        <li>Pravidelné revize elektroinstalací a hromosvodů (LPS)</li>
-        <li>Revize před prodejem nebo pronájmem bytu</li>
-        <li>Revizní zpráva podle platných ČSN a zákona č. 250/2021 Sb.</li>
-        <li>Hlídání termínu příští revize</li>
-      </ul>
-    </article>
-    <article class="card" id="elektro">
-      <h3>Elektroinstalace</h3>
-      <p class="for">Opravy, úpravy a rekonstrukce v bytech, domech a provozovnách</p>
-      <ul>
-        <li>Odstranění závad zjištěných při revizi</li>
-        <li>Výměna a doplnění rozvaděčů</li>
-        <li>Proudové chrániče a přepěťové ochrany</li>
-        <li>Rekonstrukce rozvodů v bytě</li>
-      </ul>
-    </article>
-    <article class="card" id="ezs">
-      <h3>Zabezpečení (EZS) a kamery</h3>
-      <p class="for">Rodinné domy, byty, kanceláře a menší firmy</p>
-      <ul>
-        <li>Návrh a montáž zabezpečovacího systému</li>
-        <li>Kamerové systémy s přístupem z mobilu</li>
-        <li>Servis a pravidelné kontroly</li>
-        <li>Napojení na chytrou domácnost a síť</li>
-      </ul>
-    </article>
+  <h2>Co pro vás udělám</h2>
+  <div class="tiles">
+    <a class="tile" href="revize.html"><h3>Revize elektro a hromosvodů</h3><p>Výchozí a pravidelné revize pro firmy, SVJ, pronajímatele a domácnosti. Revizní zpráva podle platných norem a hlídání termínů.</p><span class="more">Revize a ceník →</span></a>
+    <a class="tile" href="elektroinstalace.html"><h3>Elektroinstalace</h3><p>Odstranění závad po revizi, rozvaděče, proudové chrániče, přepěťové ochrany a rekonstrukce rozvodů.</p><span class="more">Elektroinstalace →</span></a>
+    <a class="tile" href="zabezpeceni.html"><h3>Zabezpečení (EZS) a kamery</h3><p>Návrh, montáž a servis zabezpečovacích a kamerových systémů pro domy, byty a menší firmy.</p><span class="more">Zabezpečení →</span></a>
   </div>
 </div></section>
-
-<section class="band"><div class="in">
-  <h2>Jak probíhá revize</h2>
-  <div class="steps">
-    <div class="step"><b>Domluva</b>Zavoláte nebo napíšete, upřesníme rozsah, termín a cenu.</div>
-    <div class="step"><b>Prohlídka a měření</b>Projdu instalaci, rozvaděče a hromosvod a změřím vše, co předepisuje norma.</div>
-    <div class="step"><b>Revizní zpráva</b>Dostanete zprávu s výsledkem, seznamem případných závad a termínem příští revize.</div>
-    <div class="step"><b>Odstranění závad</b>Pokud chcete, závady opravím a ověřím. Opravu ale můžete zadat komukoli.</div>
-  </div>
-</div></section>
-
-<section class="band cen" id="cenik"><div class="in">
-  <h2>Ceník revizí</h2>
-  <p>Ceny jsou orientační, přesnou cenu řeknu předem podle velikosti objektu a počtu obvodů. V Praze je doprava v ceně, mimo Prahu ji účtuji podle vzdálenosti.</p>
-  <div class="scroll"><table class="stack">
-    <thead><tr><th>Revize</th><th>Domácnosti (s DPH)</th><th>Firmy a SVJ (bez DPH)</th></tr></thead>
-    <tbody></tbody>
-  </table></div>
-  <p class="note">Revize vlastní nové elektroinstalace, rozsáhlejší provozovny a průmyslové objekty nacením individuálně.</p>
-</div></section>
-
-<section class="band" style="padding-top:0"><div class="in svj">
-  <div>
-    <h2>Pro SVJ a správce domů</h2>
-    <p>Společná elektroinstalace v bytovém domě je vyhrazené technické zařízení a za pravidelnou revizi odpovídá SVJ. Totéž platí pro hromosvod na střeše domu.</p>
-    <p>Revizi elektroinstalace i hromosvodu udělám při jedné návštěvě, zprávy dostanete pohromadě a termín příští revize vám včas připomenu.</p>
-  </div>
+<section class="band"><div class="in two">
+  <div><h2>Proč jeden technik na všechno</h2><p>Revizí často najdete závady, které je potřeba opravit, a při rekonstrukci se vyplatí rovnou myslet na zabezpečení. U mě to vyřešíte s jedním člověkem, který zná váš objekt.</p></div>
   <ul class="why">
-    <li>Jeden kontakt na revize, opravy i zabezpečení domu</li>
-    <li>Srozumitelné zprávy, ve kterých je jasně vidět, co je potřeba opravit a jak naléhavé to je</li>
-    <li>Pravidelné revize podle plánu, bez hlídání termínů z vaší strany</li>
+    <li>Revizní technik E2A s osvědčením TIČR, včetně hromosvodů</li>
+    <li>Koncese na technické služby k ochraně majetku a osob od roku 2004</li>
+    <li>Dlouholetá praxe v IT: kamery po síti, chytrá domácnost, zabezpečení z mobilu</li>
   </ul>
 </div></section>
-
-<section class="band me"><div class="in">
-  <h2>O mně</h2>
-  <p>Jmenuji se Petr Černý. Jsem revizní technik elektrických zařízení (E2A) a od roku 2004 mám koncesi na montáž zabezpečovacích systémů. Předtím jsem dlouhá léta pracoval v IT jako programátor, analytik a architekt řešení.</p>
-  <p>Díky tomu rozumím i tomu, co se dnes k elektroinstalaci připojuje: kamerám po síti, chytré domácnosti a zabezpečení ovládanému z mobilu.</p>
-  <div class="facts">
-    <div><strong>E2A</strong>osvědčení revizního technika TIČR, ev. č. 7869/26/R-EZ-E2A</div>
-    <div><strong>2004</strong>koncese na technické služby k ochraně majetku a osob</div>
-    <div><strong>Praha</strong>a Středočeský kraj</div>
-  </div>
+<section class="band cta-band"><div class="in">
+  <h2>Potřebujete revizi nebo elektrikáře?</h2>
+  <div class="cta"><a class="btn pri" href="tel:+420602880065">Zavolat 602 880 065</a><a class="btn" href="mailto:info@elzasystemy.cz">info@elzasystemy.cz</a></div>
 </div></section>
-
-<section class="band contact" id="kontakt"><div class="in">
-  <div>
-    <h2>Kontakt</h2>
-    <p>Napište, o jaký objekt jde a co potřebujete. Ozvu se s termínem a cenou.</p>
-  </div>
-  <div>
-    <a class="big" href="tel:+420602880065">602 880 065</a>
-    <a class="big" href="mailto:info@elzasystemy.cz">info@elzasystemy.cz</a>
-  </div>
-</div></section>
-
 <footer class="band" style="padding-block:28px"><div class="in">
   <span>Ing. Petr Černý · ElZa – elektro a zabezpečení · IČO 66870640 · místo podnikání Praha · fyzická osoba zapsaná v živnostenském rejstříku</span>
   <span>Revizní technik E2A, osvědčení TIČR ev. č. 7869/26/R-EZ-E2A</span>
 </div></footer>
-
-<script>
-{
-  const cen=[
-    ['Byt do 2+kk','od 2 400 Kč','od 2 000 Kč'],
-    ['Byt 3+kk a větší','od 3 200 Kč','od 2 700 Kč'],
-    ['Rodinný dům','od 4 500 Kč','od 3 800 Kč'],
-    ['Hromosvod rodinného domu','od 2 500 Kč','od 2 100 Kč'],
-    ['Rodinný dům včetně hromosvodu','od 6 500 Kč','od 5 400 Kč'],
-    ['Společné prostory bytového domu','–','od 4 500 Kč'],
-    ['Hromosvod bytového domu','–','od 3 000 Kč'],
-    ['Provozovny a kanceláře','–','od 80 Kč za obvod']
-  ];
-  const tb=document.querySelector('#cenik tbody');
-  tb.innerHTML=cen.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('');
-  for(const td of tb.querySelectorAll('td')){const i=td.cellIndex;td.dataset.l=['','Domácnosti','Firmy a SVJ'][i]}
-  const g=document.getElementById('rows');
-  const ns='http://www.w3.org/2000/svg';
-  const mk=(t,a)=>{const e=document.createElementNS(ns,t);for(const k in a)e.setAttribute(k,a[k]);g.appendChild(e);return e};
-  const rows=[[1,1,1,1,1,1,1,1,1],[4,1,1,1,1,1],[2,1,1,1,1,1,1,1]];
-  rows.forEach((r,i)=>{
-    const y=86+i*96;
-    mk('rect',{x:96,y:y+22,width:248,height:10,fill:'#9a9a95'});
-    let x=104;
-    r.forEach(w=>{
-      const wd=w*24;
-      mk('rect',{x,y,width:wd-2,height:56,rx:3,fill:'#fff',stroke:'#111','stroke-width':2});
-      mk('rect',{x:x+wd/2-6,y:y+16,width:10,height:22,rx:2,fill:w===4?'#2a6fdb':'#111'});
-      if(w===4)mk('circle',{cx:x+wd-16,cy:y+14,r:6,fill:'#ffe600',stroke:'#111','stroke-width':1.5});
-      x+=wd;
-    });
-  });
-}
-</script>
 </body>
 </html>
