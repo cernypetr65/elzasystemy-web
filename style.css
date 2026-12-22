@@ -60,6 +60,8 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text
 .tile:hover h3,.tile:focus-visible h3{text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:3px}
 .tile .more{margin-top:auto;padding-top:16px;font-weight:700}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.art{max-width:760px}.art h2{margin:32px 0 12px;font-size:28px}.art ul{padding-left:18px}.art li{margin-bottom:8px}
+.steps{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))!important}
 .two ul{padding-left:18px}.two li{margin-bottom:8px}
 .flag{display:inline-block;background:var(--y);color:#111;font-weight:700;padding:6px 12px;margin-top:18px}
 .cta-band{background:var(--ink);color:var(--bg)}
