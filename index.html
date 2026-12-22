@@ -53,12 +53,14 @@ nav a:hover,nav a:focus-visible{text-decoration:underline}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
 .facts div{border-top:2px solid var(--line);padding-top:12px}
 .facts strong{display:block;font-size:30px;font-weight:500;line-height:1.1}
+table{width:100%;border-collapse:collapse;margin:8px 0 18px;font-size:17px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--con)}th{font-weight:700;border-bottom:2px solid var(--line)}td:not(:first-child),th:not(:first-child){white-space:nowrap}.scroll{overflow-x:auto}
 .contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
 .big{font-size:clamp(24px,3vw,34px);font-weight:500;line-height:1.2;display:block;text-decoration:none;margin-bottom:8px}
 .note{font-size:14px;color:var(--mute)}
 footer{border-top:1px solid var(--con);font-size:15px;color:var(--mute)}
 footer .in{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
 @media(max-width:860px){.hero .in,.svj,.contact .in{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--con)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;color:var(--mute)}.stack td:first-child{padding-inline-start:0;font-weight:700}.stack td:first-child::before{content:none}}
 @media(max-width:520px){.steps,.facts{grid-template-columns:minmax(0,1fr)}nav{gap:14px}}
 </style>
 </head>
@@ -69,6 +71,7 @@ footer .in{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
     <a href="#revize">Revize</a>
     <a href="#elektro">Elektroinstalace</a>
     <a href="#ezs">Zabezpečení</a>
+    <a href="#cenik">Ceník</a>
     <a href="#kontakt">Kontakt</a>
   </nav>
 </div></header>
@@ -172,6 +175,16 @@ footer .in{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
   </div>
 </div></section>
 
+<section class="band cen" id="cenik"><div class="in">
+  <h2>Ceník revizí</h2>
+  <p>Ceny jsou orientační, přesnou cenu řeknu předem podle velikosti objektu a počtu obvodů. V Praze je doprava v ceně, mimo Prahu ji účtuji podle vzdálenosti.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Revize</th><th>Domácnosti (s DPH)</th><th>Firmy a SVJ (bez DPH)</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p class="note">Revize vlastní nové elektroinstalace, rozsáhlejší provozovny a průmyslové objekty nacením individuálně.</p>
+</div></section>
+
 <section class="band" style="padding-top:0"><div class="in svj">
   <div>
     <h2>Pro SVJ a správce domů</h2>
@@ -202,19 +215,31 @@ footer .in{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
     <p>Napište, o jaký objekt jde a co potřebujete. Ozvu se s termínem a cenou.</p>
   </div>
   <div>
-    <a class="big" href="tel:+420000000000">+420 000 000 000</a>
+    <a class="big" href="tel:+420602880065">602 880 065</a>
     <a class="big" href="mailto:info@elzasystemy.cz">info@elzasystemy.cz</a>
-    <p class="note">Telefon je zatím ukázkový a doplní se.</p>
   </div>
 </div></section>
 
 <footer class="band" style="padding-block:28px"><div class="in">
-  <span>ElZa – elektro a zabezpečení · IČO doplníme · Praha</span>
+  <span>ElZa – elektro a zabezpečení · jméno doplníme · IČO 66870640 · Praha</span>
   <span>Revizní technik E2A, číslo osvědčení TIČR doplníme</span>
 </div></footer>
 
 <script>
 {
+  const cen=[
+    ['Byt do 2+kk','od 2 400 Kč','od 2 000 Kč'],
+    ['Byt 3+kk a větší','od 3 200 Kč','od 2 700 Kč'],
+    ['Rodinný dům','od 4 500 Kč','od 3 800 Kč'],
+    ['Hromosvod rodinného domu','od 2 500 Kč','od 2 100 Kč'],
+    ['Rodinný dům včetně hromosvodu','od 6 500 Kč','od 5 400 Kč'],
+    ['Společné prostory bytového domu','–','od 4 500 Kč'],
+    ['Hromosvod bytového domu','–','od 3 000 Kč'],
+    ['Provozovny a kanceláře','–','od 80 Kč za obvod']
+  ];
+  const tb=document.querySelector('#cenik tbody');
+  tb.innerHTML=cen.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('');
+  for(const td of tb.querySelectorAll('td')){const i=td.cellIndex;td.dataset.l=['','Domácnosti','Firmy a SVJ'][i]}
   const g=document.getElementById('rows');
   const ns='http://www.w3.org/2000/svg';
   const mk=(t,a)=>{const e=document.createElementNS(ns,t);for(const k in a)e.setAttribute(k,a[k]);g.appendChild(e);return e};
