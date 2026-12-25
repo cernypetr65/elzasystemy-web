@@ -78,6 +78,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text
 .deal{display:inline-block;margin-top:4px;background:var(--y);color:var(--acc);border-radius:3px;font-size:14px;font-weight:700;padding:2px 8px}
 .artcta{margin-top:40px;background:var(--con);border:2px solid var(--line);padding:24px}.artcta p{margin:0 0 14px;font-size:18px}.artcta .btn{margin:4px 8px 4px 0}
 .menu{display:none}.callbar{display:none}
+.sent{background:var(--bg);color:var(--ink);border:2px solid var(--acc);border-radius:6px;padding:20px;font-size:18px}.sent b{display:block;margin-bottom:6px;color:var(--acc)}
 @media(max-width:860px){.hero svg{max-width:440px;justify-self:center}}
 @media(max-width:760px){
 header .in{flex-wrap:nowrap;padding-block:10px}
