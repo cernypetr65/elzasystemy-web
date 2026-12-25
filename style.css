@@ -74,6 +74,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text
 .qf input:focus-visible,.qf select:focus-visible{outline:3px solid #111;outline-offset:2px}
 @media(max-width:900px){.qf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.qf button{grid-column:1/-1;justify-self:stretch;justify-content:center}}
 @media(max-width:480px){.qf{grid-template-columns:minmax(0,1fr)}}
+.qnote{font-size:14px;margin:10px 0 0;opacity:.8}.qnote a{color:inherit}
 .top{background:var(--ink);color:var(--bg);font-size:15px}
 .top .in{display:flex;gap:22px;flex-wrap:wrap;padding:8px max(5vw,16px)}
 .top a{text-decoration:none;font-weight:700}.top span{margin-left:auto;opacity:.8}
