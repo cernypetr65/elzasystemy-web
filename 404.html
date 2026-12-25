@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stránka nenalezena | ElZa</title>
+<meta name="description" content="Tato stránka neexistuje.">
+<base href="/"><link rel="canonical" href="https://elzasystemy.cz/404.html">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="ElZa – elektro a zabezpečení">
+<meta property="og:title" content="Stránka nenalezena | ElZa">
+<meta property="og:description" content="Tato stránka neexistuje.">
+<meta property="og:url" content="https://elzasystemy.cz/404.html">
+<meta property="og:image" content="https://elzasystemy.cz/og.png">
+<meta name="theme-color" content="#0f2a4a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="hanken-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top"><div class="in"><a href="tel:+420602880065">602 880 065</a><a href="mailto:info@elzasystemy.cz">info@elzasystemy.cz</a><span>Praha a Středočeský kraj</span></div></div>
+<header><div class="in">
+  <a class="logo" href="index.html">ElZa<span>elektro a zabezpečení</span></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav" onclick="var o=document.body.classList.toggle('navopen');this.setAttribute('aria-expanded',o)"><span></span>Menu</button>
+  <nav id="nav"><a href="index.html">Úvod</a><a href="revize.html">Revize</a><a href="elektroinstalace.html">Elektroinstalace</a><a href="zabezpeceni.html">Zabezpečení</a><a href="poradna.html">Poradna</a><a href="o-mne.html">O mně</a><a href="kontakt.html">Kontakt</a></nav>
+</div></header>
+<section class="band ph"><div class="in"><div class="crumb"><a href="index.html">Úvod</a> / 404</div><h1>Stránka nenalezena</h1><p>Tuhle stránku jsem nenašel. Možná byla přesunuta, nebo je v odkazu překlep.</p></div></section><section class="band"><div class="in"><div class="cta"><a class="btn pri" href="/">Na úvodní stránku</a><a class="btn" href="/revize.html">Revize a ceník</a><a class="btn" href="/kontakt.html">Kontakt</a></div></div></section>
+<div class="callbar"><a href="tel:+420602880065">Zavolat</a><a href="kontakt.html">Poptávka</a></div>
+<section class="band cta-band"><div class="in">
+  <h2>Potřebujete revizi nebo elektrikáře?</h2>
+  <div class="cta"><a class="btn pri" href="tel:+420602880065">Zavolat 602 880 065</a><a class="btn" href="mailto:info@elzasystemy.cz">info@elzasystemy.cz</a></div>
+</div></section>
+<footer class="band" style="padding-block:28px"><div class="in">
+  <span>Ing. Petr Černý · ElZa – elektro a zabezpečení · IČO 66870640 · místo podnikání Praha · fyzická osoba zapsaná v živnostenském rejstříku</span>
+  <span>Revizní technik E2A, osvědčení TIČR ev. č. 7869/26/R-EZ-E2A · <a href="osobni-udaje.html">Ochrana osobních údajů</a></span>
+</div></footer>
+<script>
+document.querySelectorAll('form[action*="formsubmit.co"]').forEach(function(f){f.addEventListener('submit',function(e){
+e.preventDefault();var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;b.textContent='Odesílám…';}
+fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+.then(function(r){return r.json()}).then(function(d){if(String(d.success)!=='true')throw 0;
+var m=document.createElement('div');m.className='sent';m.setAttribute('role','status');m.innerHTML='<b>Děkuji, poptávka je odeslaná.</b> Ozvu se vám co nejdřív, obvykle do druhého pracovního dne. Pokud spěcháte, volejte <a href="tel:+420602880065">602 880 065</a>.';
+f.replaceWith(m);m.scrollIntoView({block:'center'});}).catch(function(){f.submit();});});});
+</script>
+</body>
+</html>

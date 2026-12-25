@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elzasystemy.cz/sitemap.xml
