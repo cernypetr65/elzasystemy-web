@@ -64,5 +64,12 @@ fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',bo
 var m=document.createElement('div');m.className='sent';m.setAttribute('role','status');m.innerHTML='<b>Děkuji, poptávka je odeslaná.</b> Ozvu se vám obvykle tentýž den, nejpozději do 24 hodin. Pokud spěcháte, volejte <a href="tel:+420602880065">602 880 065</a>.';
 f.replaceWith(m);m.scrollIntoView({block:'center'});}).catch(function(){f.submit();});});});
 </script>
+<script>
+(function(){var z=document.querySelectorAll('a.zoom');if(!z.length||!window.HTMLDialogElement)return;
+var d=document.createElement('dialog');d.className='lb';d.innerHTML='<button type="button" aria-label="Zavřít">×</button><img alt=""><p></p>';document.body.appendChild(d);
+var im=d.querySelector('img'),cap=d.querySelector('p');
+d.querySelector('button').onclick=function(){d.close()};d.addEventListener('click',function(e){if(e.target===d||e.target===im)d.close()});
+z.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();im.src=a.href;im.alt=a.querySelector('img').alt;var f=a.parentNode.querySelector('figcaption');cap.textContent=f?f.textContent:'';d.showModal();})});})();
+</script>
 </body>
 </html>

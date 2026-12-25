@@ -29,8 +29,8 @@
 <section class="band" style="padding-top:0"><div class="in">
   <h2>Z mé práce</h2>
   <div class="gal">
-    <figure><img src="img/rozvadec-hotovy.jpg" width="900" height="1199" loading="lazy" alt="Nový bytový rozvaděč s jističi a proudovými chrániči, hotový stav"><figcaption>Nový bytový rozvaděč: každý okruh má vlastní jistič, zásuvkové okruhy chrání proudové chrániče.</figcaption></figure>
-    <figure><img src="img/rozvadec-zapojeni.jpg" width="900" height="1200" loading="lazy" alt="Zapojení rozvaděče pod krytem, popsané vodiče a svorkovnice"><figcaption>Totéž pod krytem: přehledné zapojení, každý vodič popsaný podle okruhu, aby se v rozvaděči vyznal i další elektrikář.</figcaption></figure>
+    <figure><a class="zoom" href="img/rozvadec-hotovy.jpg"><img src="img/rozvadec-hotovy-nahled.jpg" width="360" height="480" loading="lazy" alt="Nový bytový rozvaděč s jističi a proudovými chrániči, hotový stav"></a><figcaption>Nový bytový rozvaděč: každý okruh má vlastní jistič, zásuvkové okruhy chrání proudové chrániče.</figcaption></figure>
+    <figure><a class="zoom" href="img/rozvadec-zapojeni.jpg"><img src="img/rozvadec-zapojeni-nahled.jpg" width="360" height="480" loading="lazy" alt="Zapojení rozvaděče pod krytem, popsané vodiče a svorkovnice"></a><figcaption>Totéž pod krytem: přehledné zapojení, každý vodič popsaný podle okruhu, aby se v rozvaděči vyznal i další elektrikář.</figcaption></figure>
   </div>
 </div></section>
 <section class="band" style="padding-top:0"><div class="in">
@@ -80,6 +80,13 @@ fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',bo
 .then(function(r){return r.json()}).then(function(d){if(String(d.success)!=='true')throw 0;
 var m=document.createElement('div');m.className='sent';m.setAttribute('role','status');m.innerHTML='<b>Děkuji, poptávka je odeslaná.</b> Ozvu se vám obvykle tentýž den, nejpozději do 24 hodin. Pokud spěcháte, volejte <a href="tel:+420602880065">602 880 065</a>.';
 f.replaceWith(m);m.scrollIntoView({block:'center'});}).catch(function(){f.submit();});});});
+</script>
+<script>
+(function(){var z=document.querySelectorAll('a.zoom');if(!z.length||!window.HTMLDialogElement)return;
+var d=document.createElement('dialog');d.className='lb';d.innerHTML='<button type="button" aria-label="Zavřít">×</button><img alt=""><p></p>';document.body.appendChild(d);
+var im=d.querySelector('img'),cap=d.querySelector('p');
+d.querySelector('button').onclick=function(){d.close()};d.addEventListener('click',function(e){if(e.target===d||e.target===im)d.close()});
+z.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();im.src=a.href;im.alt=a.querySelector('img').alt;var f=a.parentNode.querySelector('figcaption');cap.textContent=f?f.textContent:'';d.showModal();})});})();
 </script>
 </body>
 </html>
