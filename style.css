@@ -94,6 +94,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text
 .deal{display:inline-block;margin-top:4px;background:var(--y);color:var(--acc);border-radius:3px;font-size:14px;font-weight:700;padding:2px 8px}
 .artcta{margin-top:40px;background:var(--con);border:2px solid var(--line);padding:24px}.artcta p{margin:0 0 14px;font-size:18px}.artcta .btn{margin:4px 8px 4px 0}
 .menu{display:none}.callbar{display:none}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:900px}.gal figure{margin:0}.gal img{width:100%;height:auto;display:block;border-radius:6px;border:1px solid var(--con)}.gal figcaption{font-size:15px;color:var(--mute);margin-top:8px}
 .faq{max-width:860px}.faq details{border-top:1px solid var(--con);padding:4px 0}.faq details:last-child{border-bottom:1px solid var(--con)}.faq summary{cursor:pointer;font-weight:700;font-size:19px;padding:14px 32px 14px 0;list-style:none;position:relative}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:26px;font-weight:400;color:var(--acc)}.faq details[open] summary::after{content:"–"}.faq details p{margin:0 0 16px}.faq a{color:var(--acc)}
 .sent{background:var(--bg);color:var(--ink);border:2px solid var(--acc);border-radius:6px;padding:20px;font-size:18px}.sent b{display:block;margin-bottom:6px;color:var(--acc)}
 @media(max-width:860px){.hero svg{max-width:440px;justify-self:center}}
