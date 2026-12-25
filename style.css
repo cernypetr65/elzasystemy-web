@@ -76,6 +76,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text
 @media(max-width:480px){.qf{grid-template-columns:minmax(0,1fr)}}
 .qnote{font-size:14px;margin:10px 0 0;opacity:.8}.qnote a{color:inherit}
 .deal{display:inline-block;margin-top:4px;background:var(--y);color:#111;font-size:14px;font-weight:700;padding:2px 8px}
+.artcta{margin-top:40px;background:var(--con);border:2px solid var(--line);padding:24px}.artcta p{margin:0 0 14px;font-size:18px}.artcta .btn{margin:4px 8px 4px 0}
 .top{background:var(--ink);color:var(--bg);font-size:15px}
 .top .in{display:flex;gap:22px;flex-wrap:wrap;padding:8px max(5vw,16px)}
 .top a{text-decoration:none;font-weight:700}.top span{margin-left:auto;opacity:.8}
