@@ -91,10 +91,10 @@
     <div><label for="q-jmeno">Jméno</label><input id="q-jmeno" name="Jméno" required autocomplete="name"></div>
     <div><label for="q-tel">Telefon</label><input id="q-tel" name="Telefon" type="tel" required autocomplete="tel"></div>
     <div><label for="q-lok">Lokalita</label><input id="q-lok" name="Lokalita" required placeholder="např. Praha 6"></div>
-    <div><label for="q-sl">Služba</label><select id="q-sl" name="Služba" required><option value="">Vyberte</option><option>Revize elektroinstalace</option><option>Revize hromosvodu</option><option>Elektroinstalace a opravy</option><option>Zabezpečení a kamery</option><option>Jiné</option></select></div>
+    <div><label for="q-sl">Služba</label><select id="q-sl" name="Služba" required><option value="">Vyberte</option><option>Revize elektroinstalace</option><option>Revize hromosvodu</option><option>Elektroinstalace a opravy</option><option>Zabezpečení a kamery</option><option>Nevím, potřebuji poradit</option></select></div>
     <button class="btn pri" type="submit">Chci zavolat zpět</button>
   </form>
-  <p class="qnote">Odesláním berete na vědomí <a href="osobni-udaje.html">zpracování osobních údajů</a>.</p>
+  <p class="qnote"><b>Ozvu se obvykle tentýž den, nejpozději do 24 hodin.</b> Odesláním berete na vědomí <a href="osobni-udaje.html">zpracování osobních údajů</a>.</p>
 </div></section>
 <section class="band svc"><div class="in">
   <h2>Co pro vás udělám</h2>
@@ -145,7 +145,7 @@ document.querySelectorAll('form[action*="formsubmit.co"]').forEach(function(f){f
 e.preventDefault();var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;b.textContent='Odesílám…';}
 fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
 .then(function(r){return r.json()}).then(function(d){if(String(d.success)!=='true')throw 0;
-var m=document.createElement('div');m.className='sent';m.setAttribute('role','status');m.innerHTML='<b>Děkuji, poptávka je odeslaná.</b> Ozvu se vám co nejdřív, obvykle do druhého pracovního dne. Pokud spěcháte, volejte <a href="tel:+420602880065">602 880 065</a>.';
+var m=document.createElement('div');m.className='sent';m.setAttribute('role','status');m.innerHTML='<b>Děkuji, poptávka je odeslaná.</b> Ozvu se vám obvykle tentýž den, nejpozději do 24 hodin. Pokud spěcháte, volejte <a href="tel:+420602880065">602 880 065</a>.';
 f.replaceWith(m);m.scrollIntoView({block:'center'});}).catch(function(){f.submit();});});});
 </script>
 </body>

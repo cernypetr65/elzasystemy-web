@@ -37,7 +37,7 @@
     <p>Ing. Petr Černý<br>IČO 66870640<br>Plátce DPH<br>Místo podnikání Praha</p>
   </div>
 </div></section><section class="band svc"><div class="in two">
-  <div><h2>Napište mi</h2><p>Napište, o jaký objekt jde a co potřebujete. Ozvu se s termínem a cenou, obvykle do druhého pracovního dne.</p><p>Raději voláte? <a href="tel:+420602880065"><b>602 880 065</b></a></p></div>
+  <div><h2>Napište mi</h2><p>Napište, o jaký objekt jde a co potřebujete. Ozvu se s termínem a cenou obvykle tentýž den, nejpozději do 24 hodin.</p><p>Raději voláte? <a href="tel:+420602880065"><b>602 880 065</b></a></p></div>
   <form class="frm" action="https://formsubmit.co/info@elzasystemy.cz" method="POST">
     <input type="hidden" name="_subject" value="Poptávka z webu: kontakt">
     <input type="hidden" name="_next" value="https://elzasystemy.cz/dekujeme.html">
@@ -66,7 +66,7 @@ document.querySelectorAll('form[action*="formsubmit.co"]').forEach(function(f){f
 e.preventDefault();var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;b.textContent='Odesílám…';}
 fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
 .then(function(r){return r.json()}).then(function(d){if(String(d.success)!=='true')throw 0;
-var m=document.createElement('div');m.className='sent';m.setAttribute('role','status');m.innerHTML='<b>Děkuji, poptávka je odeslaná.</b> Ozvu se vám co nejdřív, obvykle do druhého pracovního dne. Pokud spěcháte, volejte <a href="tel:+420602880065">602 880 065</a>.';
+var m=document.createElement('div');m.className='sent';m.setAttribute('role','status');m.innerHTML='<b>Děkuji, poptávka je odeslaná.</b> Ozvu se vám obvykle tentýž den, nejpozději do 24 hodin. Pokud spěcháte, volejte <a href="tel:+420602880065">602 880 065</a>.';
 f.replaceWith(m);m.scrollIntoView({block:'center'});}).catch(function(){f.submit();});});});
 </script>
 </body>
