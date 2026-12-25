@@ -60,6 +60,14 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text
 .tile:hover h3,.tile:focus-visible h3{text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:3px}
 .tile .more{margin-top:auto;padding-top:16px;font-weight:700}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.quick{background:var(--y);color:#111;padding-block:28px}.quick h2{margin-bottom:14px;font-size:26px}
+.qf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:12px;align-items:end}
+.qf label{display:block;font-weight:700;font-size:15px;margin-bottom:4px}
+.qf input,.qf select{font:inherit;font-size:16px;padding:11px;border:2px solid #111;background:#fff;color:#111;width:100%;min-height:48px}
+.qf button{cursor:pointer;font:inherit;font-weight:700;background:#111;color:#fff;border-color:#111}
+.qf input:focus-visible,.qf select:focus-visible{outline:3px solid #111;outline-offset:2px}
+@media(max-width:900px){.qf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.qf button{grid-column:1/-1;justify-self:stretch;justify-content:center}}
+@media(max-width:480px){.qf{grid-template-columns:minmax(0,1fr)}}
 .top{background:var(--ink);color:var(--bg);font-size:15px}
 .top .in{display:flex;gap:22px;flex-wrap:wrap;padding:8px max(5vw,16px)}
 .top a{text-decoration:none;font-weight:700}.top span{margin-left:auto;opacity:.8}
