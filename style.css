@@ -80,6 +80,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text
 .frm input:focus-visible,.frm textarea:focus-visible{outline:3px solid var(--y);outline-offset:1px}
 .frm button{margin-top:14px;cursor:pointer;justify-self:start;font:inherit;font-weight:700}
 @media(max-width:520px){.top span{display:none}}
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}.parts figure{margin:0}.parts svg{width:100%;height:auto;display:block;border:2px solid var(--line)}.parts figcaption{margin-top:10px;font-size:15px}.parts figcaption b{display:block;font-size:18px;margin-bottom:4px}
 .art{max-width:760px}.art h2{margin:32px 0 12px;font-size:28px}.art ul{padding-left:18px}.art li{margin-bottom:8px}
 .steps{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))!important}
 .two ul{padding-left:18px}.two li{margin-bottom:8px}
